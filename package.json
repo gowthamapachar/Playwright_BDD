@@ -22,7 +22,6 @@
   },
   "devDependencies": {
     "cross-env": "^7.0.3",
-    "multiple-cucumber-html-reporter": "^1.28.0",
     "allure-commandline": "^2.21.0"
   }
 }
